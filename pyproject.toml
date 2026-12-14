@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telemetrics"
+version = "0.1.0"
+description = "Telegram history analysis and poll tools"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Telethon>=1.45.0,<2"]
+
+[project.optional-dependencies]
+meetings = ["matplotlib>=3.8,<4"]
+
+[project.scripts]
+telemetrics = "telemetrics.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["telemetrics*"]
